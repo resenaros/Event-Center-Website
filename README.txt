@@ -1,117 +1,115 @@
-Project Requirements
+# UNI Event Center Website
 
-/
+**Deployed URL:** https://resenaros.github.io/Event-Center-Website/ 
 
-Step 0: Website Structure
 
-I have created 5 HTML files in the project folder, each fulfilling specific requirements. The HTML files have been named the following:
+---
 
-Home Page.html (Home Page)
+## Project Overview
 
-Events Page.html (Events Page)
+This project is a multi-page responsive website for the fictional **UNI Event Center**. The site showcases various features such as events, menu, location, and a contact form, all styled for usability and visual consistency.
 
-Menu Page.html (Menu Page)
+---
 
-Location Page.html (Location Page)
+## Features & Structure
 
-Contact Us Page.html (Contact Us Page)
+### Website Structure
 
-/
+- **5 HTML Pages**:
+  - `index.html` (Home Page)
+  - `events-page.html` (Events Page)
+  - `menu-page.html` (Menu Page)
+  - `location-page.html` (Location Page)
+  - `contact-us-page.html` (Contact Us Page)
 
-Step 1: Navigation Bar
+---
 
-1. I developed a responsive navigation bar that includes links to all pages, the About Us section on the Home Page, and incorporated image icons for decoration.
+### Navigation Bar
 
-2. The navbar links work consistently across all pages
+- Fully responsive navigation bar with:
+  - Links to all pages and the About Us section on the Home Page.
+  - Decorative image icons.
+- Consistent navigation across all pages.
 
-/
+---
 
-Step 2: Home Page
+### Home Page
 
-1. A hero section reflecting the theme of the event center has been added.
+- Hero section reflecting the event center’s theme.
+- Welcome message and About Us section.
+- Featured section with links to Events.
 
-2. A Welcome message has been included.
+---
 
-3. An About Us section has been added.
+### Events Page
 
-4. A featured section containing links to the relevant sections on the Events page has been included.
+- Uses semantic HTML elements.
+- Images and descriptions for all six events.
 
-/
+---
 
-Step 3: Events Page
+### Menu Page
 
-1. I incorporated semantic elements into the Events page, along with the remaining pages.
+- Food menu displayed in a table with three categories.
+- Two rows per category with name, price, and image.
+- Hover effects and alternating striped rows for visual clarity.
 
-2. I added images and descriptions for all six events.
+---
 
-/
+### Location Page
 
-Step 4: Menu Page:
+- Address, event hours, and a nearby landmark.
+- Embedded Google Map (iframe).
+- Content is centered using CSS.
 
-1. I developed a table to present the food menu, which includes three category headers and two rows for each category, featuring the corresponding name, price, and image.
+---
 
-2. I incorporated both hover effects and alternating striped rows.
+### Contact Us Page
 
-/
+- Contact form with fields for name, email, and message/inquiry.
+- All fields required; placeholder and example data included.
 
-Step 5: Location Page
+---
 
-1. An address, event hours, and a nearby landmark were included.
+### Responsive Design
 
-2. A Google map was embedded using the iframe element.
+- Media queries for desktop, tablet, and mobile support.
+- Flexbox used for layout and alignment.
 
-3. The content was centered with CSS.
+---
 
-/
+### CSS
 
-Step 6: Contact Us
+- Focus on visual consistency and usability.
+- Special attention to form and navbar styling.
 
-1. I have created a form that includes fields for name, email, and message/inquiry. 
+---
 
-2. All fields are required and include placeholder text. 
+## Learnings and Challenges
 
-3. Example data has been provided in the fields to replicate submissions.
+- Regularly reorganized and revised CSS for clarity and consistency.
+- Explored different CSS selection techniques to fix layout and color issues.
+- Adjusted the navbar to prevent overlap with body content.
+- Learned new shortcuts in Visual Studio Code.
+- Gained experience using machine learning platforms for code analysis and debugging.
+- Improving skills in writing clear, effective prompts.
 
-/
+---
 
-Step 7: Responsive Design
+## Tools & Resources Used
 
-1. I used media queries to guarantee the website functions effectively on desktops, tablets, and mobile devices.
+- **ChatGPT:** Code generation and debugging assistance.
+- **YouTube (Fireship):** Concept for responsive navigation bar.
+- **Developer Tools:** Troubleshooting and extracting SVG/image icons.
+- **Icons:** Fontawesome, Lineicons, The Noun Project.
+- **Copilot Assistant:** README revision and restructuring.
+- **Prettier:** HTML code formatting.
 
-2. I utilized flexbox for layout and alignment.
+---
 
-/
+## Deployment
 
-Step 8: CSS
+The site is publicly hosted at:  
+** https://resenaros.github.io/Event-Center-Website/ **
 
-1. I styled the form for usability and visual consistency
-
-/
-
-Learnings and struggles: 
-
-1. I consistently reorganized and revised my CSS code to maintain visual consistency, clarity, and avoid redundancy.
-
-2. I explored alternative ways for selecting elements in CSS, as it was disrupting the page layout, particularly in terms of content alignment and color.
-
-3. Adjustments to the CSS were frequently made, especially revolving around the navbar element, to prevent it from obscuring the body content.
-
-4. I had the chance to explore additional shortcuts in Visual Studio Code.
-
-5. I had the opportunity to utilise machine learning platforms to analyse code and aid in debugging. However, I still need to improve my skills in formulating clear prompts for the platforms to comprehend effectively.
-
-Tools used:
-
-/
-
-1. ChatGPT for generating initial code and assisting in debugging processes.
-
-2. In instances where machine learning platforms did not assist in debugging, I primarily turned to YouTube, specifically the channel http://www.youtube.com/@Fireship, from which I derived the concept for the responsive navigation bar. 
-
-3. In the event that YouTube or machine learning platforms did not assist with debugging, I utilized Developer Tools to troubleshoot or obtain SVG/image icons by copying the outerHTML from the relevant section and pasting it into my code.
-
-4. Icons were sourced from the websites of Fontawesome, Lineicons, and The Noun Project.
-
-5. The Copilot assistant was utilized to revise and restructure the README.txt file.
-
-6. Organized the HTML using the Prettier - Code formatter extension.
+---
