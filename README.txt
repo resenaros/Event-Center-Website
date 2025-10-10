@@ -1,3 +1,4 @@
+###Make site responsive to mobile devices
 # UNI Event Center Website
 
 **Deployed URL:** https://resenaros.github.io/Event-Center-Website/ 

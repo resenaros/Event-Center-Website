@@ -1,0 +1,15 @@
+.location-header {
+  font-style: italic;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+.location-details h2 {
+  margin-bottom: 1rem;
+}
+.map iframe {
+  border: 0.25rem solid #000;
+  border-radius: 1rem;
+  width: 100%;
+  max-width: 600px;
+  height: 400px;
+}

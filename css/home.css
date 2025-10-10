@@ -1,0 +1,27 @@
+/* Home Page Featured Section */
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 2rem 0;
+}
+section img {
+  margin-bottom: 1rem;
+}
+#Featured ul {
+  list-style-type: none;
+  padding: 0;
+}
+#Featured li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+#Featured a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+}
+#Featured a:hover {
+  color: #4f46e5;
+}

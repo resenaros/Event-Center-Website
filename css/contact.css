@@ -1,0 +1,42 @@
+.contact-container {
+  max-width: 60%;
+  margin: 1rem auto 4rem auto;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1), 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+input:focus,
+textarea:focus {
+  outline: 1px solid blue;
+}
+button.submit-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #818f9c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 1s ease;
+}
+button.submit-btn:hover {
+  background-color: #57a4f7;
+}
+input:invalid,
+textarea:invalid {
+  border-color: #e74c3c;
+}
+input:valid,
+textarea:valid {
+  border-color: #2ecc71;
+}
