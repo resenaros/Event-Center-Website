@@ -96,7 +96,7 @@
     <!-- Form -->
     <main class="contact-container">
       <h2>Contact Us</h2>
-      <form action="#" method="POST">
+      <form action="#submitted" method="get" autocomplete="off">
         <section>
           <label for="name">Name:</label>
           <input
@@ -135,6 +135,16 @@ Please input your questions and concerns here and we will get back to you within
           <button type="submit" class="submit-btn">Submit</button>
         </section>
       </form>
+      <!-- Confirmation message, hidden by default, shown when form is submitted -->
+      <div id="submitted" class="confirmation-message">
+        <h3>Thank you!</h3>
+        <p>
+          Your message has been submitted. We’ll get back to you within 24h.
+        </p>
+        <a href="contact-us-page.html" class="confirmation-close"
+          >Back to form</a
+        >
+      </div>
     </main>
   </body>
 </html>

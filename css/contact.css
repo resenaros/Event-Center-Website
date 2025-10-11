@@ -40,3 +40,32 @@ input:valid,
 textarea:valid {
   border-color: #2ecc71;
 }
+
+/* Confirmation message styles */
+.confirmation-message {
+  display: none;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #e6ffe6;
+  color: #256029;
+  border: 1px solid #b2d8b2;
+  border-radius: 0.5rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(39, 174, 96, 0.07);
+}
+#submitted:target {
+  display: block;
+}
+.confirmation-close {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1.5rem;
+  background: #57a4f7;
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.confirmation-close:hover {
+  background: #256029;
+}

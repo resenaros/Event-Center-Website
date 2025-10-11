@@ -1,5 +1,3 @@
-###Make site responsive to mobile devices 
-### add a defualt message when a form is submited
 # UNI Event Center Website
 
 **Deployed URL:** https://resenaros.github.io/Event-Center-Website/ 
