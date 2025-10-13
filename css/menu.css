@@ -1,8 +1,10 @@
+/* menu-page */
+/* menu.css */
 .menu {
   width: 90%;
   max-width: 900px;
   margin: 0 auto;
-  padding: 2rem 0.5rem;
+  padding: 0 0.5rem 2rem 0.5rem;
 }
 .menu h2 {
   font-size: 2rem;
